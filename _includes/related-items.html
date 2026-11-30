@@ -1,4 +1,4 @@
-{% if include.related.papers or include.related.projects %}
+{% if include.related.papers or include.related.projects or include.related.links %}
 <div class="related-items">
   {% if include.related.papers %}
   <div class="related-group">
@@ -13,6 +13,14 @@
     <span class="related-label">Projects</span>
     <ul class="item-links" aria-label="Related projects">
       {% for item in include.related.projects %}<li><a href="#project-{{ item.id }}">{% include link-icon.html label='Project' %}<span>{{ item.title }}</span></a></li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+  {% if include.related.links %}
+  <div class="related-group">
+    <span class="related-label">Write-ups</span>
+    <ul class="item-links" aria-label="Related write-ups">
+      {% for item in include.related.links %}<li><a href="{{ item.url }}">{% include link-icon.html label='docs' %}<span>{{ item.title }}</span></a></li>{% endfor %}
     </ul>
   </div>
   {% endif %}

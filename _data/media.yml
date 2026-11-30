@@ -16,6 +16,16 @@
 #                   rest of the site: Jan., Feb., ..., May, June, July, Sept.)
 # ---------------------------------------------------------------------------
 
+- title: "Table Entity Reconciliation Over Knowledge Graphs: Experimental Results"
+  outlet: "Graphwise"
+  type: "Blog post"
+  format: "article"
+  lang: "en"
+  date: "Nov. 2026"
+  sort_key: "2026-11-26"
+  url: "https://graphwise.ai/blog/table-entity-reconciliation-over-knowledge-graphs-experimental-results/"
+  featured: true  # co-authored with Petar Mitankin and Nikola Tulechki
+
 - title: "EUCYS – Synthetic image detection via supervised contrastive learning"
   outlet: "Katowice – European City of Science"
   type: "Project video"
