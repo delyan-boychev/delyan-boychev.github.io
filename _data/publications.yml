@@ -1,7 +1,10 @@
 # ---------------------------------------------------------------------------
 # Publications — auto-sorted by year (newest first).
 # Required fields: id, title, authors, year, type, venue, summary, links
-# Optional fields: status (e.g. "Under review"), image, image_alt
+# Optional fields: month (first release, e.g. "Mar."; same spelling rules as
+#   the rest of the site), status (e.g. "Under review"), image, image_alt
+# `year` and `month` are the first public release (usually arXiv v1), not the
+#   venue year: the venue carries its own year, e.g. "AAAI 2027".
 # `id` must be unique and URL-safe; research projects use it for internal links.
 # To add a paper: copy one block, fill it in. Done.
 # ---------------------------------------------------------------------------
@@ -9,7 +12,8 @@
 - id: "osmda"
   title: "OSMDA: OpenStreetMap-based Domain Adaptation for Remote Sensing VLMs"
   authors: "Stefan Maria Ailuro, Mario Markov, Mohammad Mahdi, Delyan Boychev, Luc Van Gool, Danda Pani Paudel"
-  year: 2027
+  year: 2026
+  month: "Mar."
   type: "Conference paper"
   venue: "AAAI 2027"
   link: "https://arxiv.org/abs/2603.11804"
@@ -26,6 +30,7 @@
   title: "Fast and Exact Relative-Position Attention via Structure-Aware Kernels"
   authors: "Delyan Boychev, Ivo Petrov, Dimitar I. Dimitrov"
   year: 2026
+  month: "Nov."
   type: "Preprint"
   venue: "arXiv"
   status: "Under review"
@@ -42,7 +47,8 @@
 - id: "imaginet"
   title: "ImagiNet: A Multi-Content Benchmark for Synthetic Image Detection"
   authors: "Delyan Boychev, Radostin Cholakov"
-  year: 2025
+  year: 2024
+  month: "July"
   type: "Workshop paper"
   venue: "AAAI 2025 Workshop on Datasets and Evaluators of AI Safety"
   status: "Oral"
@@ -60,6 +66,7 @@
   title: "Interpretable Computer Vision Models through Adversarial Training: Unveiling the Robustness-Interpretability Connection"
   authors: "Delyan Boychev"
   year: 2023
+  month: "July"
   type: "Preprint"
   venue: "arXiv"
   link: "https://arxiv.org/abs/2307.02500"
