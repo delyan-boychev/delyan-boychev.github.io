@@ -138,7 +138,7 @@
     - "Early-stage project on adapting and evaluating vision-language models for satellite imagery understanding."
     - "Built data pipelines for large-scale satellite datasets (preprocessing, efficient data loading)."
     - "Developed evaluation metrics and benchmarking protocols, and contributed to parts of the training pipeline."
-    - "This work resulted in the OSMDA preprint (see Publications)."
+    - "This work resulted in OSMDA, accepted at AAAI 2027 (see Publications)."
 
 - id: "spatial-point-cloud"
   title: "3D Scene Processing"

@@ -18,8 +18,8 @@
   {% endif %}
   {% if include.related.links %}
   <div class="related-group">
-    <span class="related-label">Write-ups</span>
-    <ul class="item-links" aria-label="Related write-ups">
+    <span class="related-label">Blog</span>
+    <ul class="item-links" aria-label="Related blog posts">
       {% for item in include.related.links %}<li><a href="{{ item.url }}">{% include link-icon.html label='docs' %}<span>{{ item.title }}</span></a></li>{% endfor %}
     </ul>
   </div>

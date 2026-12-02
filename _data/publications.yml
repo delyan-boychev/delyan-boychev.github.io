@@ -9,10 +9,9 @@
 - id: "osmda"
   title: "OSMDA: OpenStreetMap-based Domain Adaptation for Remote Sensing VLMs"
   authors: "Stefan Maria Ailuro, Mario Markov, Mohammad Mahdi, Delyan Boychev, Luc Van Gool, Danda Pani Paudel"
-  year: 2026
-  type: "Preprint"
-  venue: "arXiv"
-  status: "Under review"
+  year: 2027
+  type: "Conference paper"
+  venue: "AAAI 2027"
   link: "https://arxiv.org/abs/2603.11804"
   summary: "A self-contained adaptation framework that uses OpenStreetMap data to generate geographic supervision without manual labels or a stronger external teacher."
   image: "/assets/img/publications/osmda.webp"
